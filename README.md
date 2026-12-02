@@ -5,9 +5,10 @@
 bob/      (à renommer en .bob)
   rules/00-principles.md            # toujours chargé : 7 lignes, à garder court
   skills/
-    document-app/                   # documente une app depuis son code
+    document-app/                   # documente une app depuis son code (tous ses composants)
       SKILL.md
-      templates/endpoint-ta.md
+      templates/endpoint.md         # même template pour fa, ta, en…
+      templates/screen.md           # écrans du front
       templates/data-model.md
     write-analysis/                 # écrit OU challenge une analyse
       SKILL.md
@@ -24,12 +25,12 @@ bob/      (à renommer en .bob)
 ## Utilisation
 | Tu veux… | Dis à Bob |
 |---|---|
-| Documenter une app | « Documente cette application » → inventaire, puis endpoints TA par lots, puis data model |
+| Documenter une app | « Documente cette application » → inventaire des composants et de leur rôle, puis endpoints et écrans par lots, data model, carte des règles |
 | Écrire une analyse | « Écris l'analyse pour : <la demande> » |
 | Challenger une analyse ou une idée | « Challenge cette analyse » → uniquement les questions et cas limites |
 
 ## Premier test
-1. Lancer `document-app` sur une petite application : l'inventaire + 3 endpoints TA.
+1. Lancer `document-app` sur une petite application : l'inventaire + 3 endpoints. Vérifier que Bob a bien deviné le rôle de chaque composant.
 2. Rejouer avec `write-analysis` une analyse que tu as déjà écrite à la main, et comparer.
 3. Noter ce qui manque ou ce qui est en trop : c'est ce qui décidera de la suite.
 
