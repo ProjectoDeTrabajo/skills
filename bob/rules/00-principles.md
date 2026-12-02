@@ -8,3 +8,4 @@
 - **Never answer a business question yourself.** List it as an open question.
 - **Long work = batches.** If `docs/technical/_progress.md` exists and the user says "continue", read it first and follow it. Memory lives in files, not in the conversation.
 - Be short. A human reviews everything you write.
+- When you meet an unknown acronym, ID prefix or system name, check context/glossary.md and context/systems/_index.md before writing ❓. Read a system file only when needed.
